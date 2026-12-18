@@ -42,9 +42,13 @@ Una **plataforma digital colaborativa** para mejorar presentaciones, dirigida a 
 
 Un **prototipo móvil de alta fidelidad** con pantallas de bienvenida, espacios de colaboración, recursos para aprender a presentar mejor, materiales educativos y una navegación sencilla centrada en el usuario. Era conceptual, pero mostraba cómo funcionaría una plataforma real de apoyo a presentaciones efectivas.
 
+## Mi parte
+
+Fue un proyecto grupal de un semestre completo. Participé en las entrevistas, el diseño de los prototipos en Figma, el código y las presentaciones de avances. El trabajo estuvo repartido entre todo el equipo.
+
 ## Hecho con
 
-`HTML` · `CSS` · `JavaScript` · `Design Thinking` · `Prototipado de interfaces` · `UX móvil`
+`HTML` · `CSS` · `JavaScript` · `Figma` · `Design Thinking` · `Prototipado de interfaces` · `UX móvil`
 
 ---
 
